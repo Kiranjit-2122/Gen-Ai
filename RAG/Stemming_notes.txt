@@ -1,6 +1,0 @@
-What is Stemming ?
-It is a NLP technique  which converts the word or token into its root form by removing the prefix and sufix
-Examples -->
-Reading --> Read
-Studies -> Studi 
-Removing --> Remov
